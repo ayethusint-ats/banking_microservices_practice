@@ -1,10 +1,18 @@
 spring:
   application:
     name: account-service
+  datasource:
+    url: jdbc:postgresql://localhost:5433/account_db
+    username: minibank
+    password: minibank
+  jpa:
+    open-in-view: false
 server:
   port: 8081
 management:
   endpoints:
+    health:
+      show-details: always
     web:
       exposure:
         include: health,info
